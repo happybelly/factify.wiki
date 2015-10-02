@@ -2,7 +2,14 @@ Welcome to the test-multiple-projects wiki!
 
 # Code version management (Github, Eclipse)
 
-Currently, the best way to get and manage code is: (windows)
+a. In eclipse (with egit), import -> Git - > Projects from Git ...
+
+b. make edits 
+
+c. to commit: right click project name -> Team -> Commit
+
+
+Alternatively, (windows)
 
 a. in gitshell, git clone 
 
