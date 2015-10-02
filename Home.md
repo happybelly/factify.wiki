@@ -2,6 +2,8 @@ Welcome to the test-multiple-projects wiki!
 
 # Code version management (Github, Eclipse)
 
+## Github, Eclipse (with egit), Windows
+
 a. In eclipse (with egit), import -> Git - > Projects from Git ...
 
 b. make edits 
@@ -9,7 +11,7 @@ b. make edits
 c. to commit: right click project name -> Team -> Commit
 
 
-Alternatively, (windows)
+## Alternatively, (windows)
 
 a. in gitshell, git clone 
 
