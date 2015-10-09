@@ -1,3 +1,4 @@
+# Todo list
 
 0. make rules flexible
 
@@ -10,4 +11,7 @@
 2. trim down the size: possibly StanfordNLP model and core code
 
 3. version java
- 
+
+# Progress
+
+Oct. 9, 2015: evaluated on 542 non-open access pdfs, able to process 510 (94%) papers.
