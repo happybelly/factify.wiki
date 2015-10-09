@@ -1,7 +1,5 @@
 Welcome to the test-multiple-projects wiki!
 
-# Code version management (Github, Eclipse)
-
 ## Github, Eclipse (with egit), Windows
 
 a. In eclipse (with egit), import -> Git - > Projects from Git ...
