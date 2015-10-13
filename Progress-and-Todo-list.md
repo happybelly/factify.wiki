@@ -2,9 +2,9 @@
 
 0. make rules flexible
 
-0.1 record which rule results in which facts
+0.1 record which rule results in which facts -- finished on commit 55f9871bbd34e40257deb68d2abc3d9c3e4f6aa3
 
-0.2 is it possible to put all rules in one file so that in future we only need to update the rule file but the source java code (avoiding rebuilding jar and redownloading jar)
+0.2 is it possible to put all rules in one file so that in future we only need to update the rule file but the source java code (avoiding rebuilding jar and redownloading jar) -- finished on commit 5733a2724916c7f16d0cb6cc46fce48cf01b196a
 
 1. page range now is for paragraphs; we may want page range for each sentence
 
