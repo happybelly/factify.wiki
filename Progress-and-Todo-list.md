@@ -6,7 +6,7 @@
 
 0.2 is it possible to put all rules in one file so that in future we only need to update the rule file but the source java code (avoiding rebuilding jar and redownloading jar) -- finished on commit 5733a2724916c7f16d0cb6cc46fce48cf01b196a
 
--- need to record relative order of tokens (TODO)
+-- need to record relative order of tokens (TODO do we need this? )
 
 1. page range now is for paragraphs; we may want page range for each sentence
 
