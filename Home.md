@@ -1,1 +1,1 @@
-Welcome to the test-multiple-projects wiki!
+Welcome to the fact-extractor-multiple-projects wiki!
