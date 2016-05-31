@@ -1,6 +1,8 @@
 ### RuleMatcher.json ###
 RuleMatcher.json is the entry file for all ``rule files``. This file specifies each rule file's location, type, version etc. 
 
+It's located at http://factpub.org/public/fact_extractor/
+
 RuleMatcher.json is an json object, with attribute "version" and "Rules". The value of "Rules" is an json array where each element corresponds to one rule with (optional) attributes "type", "inputFilePath", "inputFileVersion", "description", and "match".
 
 * "type" attribute: categorical attribute taking values from {"postag",  "regExp", "preBuiltWordList"}.  
